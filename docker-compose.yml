@@ -1,0 +1,13 @@
+name: simutrans
+
+services:
+  server:
+    build:
+      dockerfile: Dockerfile
+    container_name: simutrans-server
+    command: [ "-server_name", "CdG", "-server_dns", "192.168.1.123", "-load", "network1", "-debug" ]
+    ports:
+      - "13356:13353/tcp"
+      - "13356:13353/udp"
+    volumes:
+      - ./saves:/srv/simutrans
