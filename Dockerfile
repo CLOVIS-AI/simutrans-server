@@ -21,7 +21,7 @@ USER 1000:1000
 RUN mkdir -p /simutrans
 RUN ln -s /usr/share/simutrans /simutrans/paksets
 
-ENTRYPOINT ["/opt/simutrans/simutrans-server", "-server", "-log", "-singleuser", "-set_pakdir", "/usr/share/simutrans/pak128", "-nomidi", "-nosound", "-set_userdir", "/srv/simutrans"]
+ENTRYPOINT ["/opt/simutrans/simutrans-server", "-server", "-log", "-singleuser", "-set_pakdir", "/usr/share/simutrans/pak128", "-nomidi", "-nosound", "-set_userdir", "/srv/simutrans", "-objects", "pak128"]
 CMD ["--help"]
 EXPOSE 13356
 
