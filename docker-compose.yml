@@ -11,3 +11,5 @@ services:
       - "13356:13353/udp"
     volumes:
       - ./saves:/srv/simutrans
+    user: 1000:984
+    userns_mode: host

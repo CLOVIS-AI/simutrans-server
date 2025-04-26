@@ -14,12 +14,12 @@ FROM archlinux:base
 
 RUN pacman -Syuu --noconfirm libpng bzip2 simutrans simutrans-pak128
 
-# TODO: create non-root user
-
 COPY --from=builder /opt/simutrans/trunk/build/simutrans/simutrans /opt/simutrans/simutrans-server
 
-RUN mkdir -p /root/simutrans
-RUN ln -s /usr/share/simutrans /root/simutrans/paksets
+RUN mkdir -p /simutrans; chmod 777 /simutrans
+USER 1000:1000
+RUN mkdir -p /simutrans
+RUN ln -s /usr/share/simutrans /simutrans/paksets
 
 ENTRYPOINT ["/opt/simutrans/simutrans-server", "-server", "-log", "-singleuser", "-set_pakdir", "/usr/share/simutrans/pak128", "-nomidi", "-nosound", "-set_userdir", "/srv/simutrans"]
 CMD ["--help"]
