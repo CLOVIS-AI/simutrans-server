@@ -1,0 +1,27 @@
+# The main Simutrans configuration file.
+# See all options here: https://github.com/simutrans/simutrans/blob/master/simutrans/config/simuconf.tab
+
+# The following are our personal recommendations for servers
+autosave = 3
+bits_per_month = 16
+tree_info = 0
+
+# The following are our personal preferences
+starting_money = 1000000
+toll_waycost_percentage = 5
+maximum_in_transit_percentage = 10000
+crossconnect_factories_percentage = 10
+industry_increase_every = 2000
+min_factory_spacing = 6
+max_factory_spacing_percent = 30
+locality_factor[0]=1800,1
+locality_factor[1]=1950,1000
+locality_factor[2]=2000,3000
+locality_factor[3]=2100,7000
+random_pedestrians = 0
+citycar_level = 14
+default_citycar_life = 36
+separate_halt_capacities = 1
+# ↓ breaks passengers if set to 1
+avoid_overcrowding = 0
+no_routing_over_overcrowded = 1
