@@ -5,9 +5,13 @@
 autosave = 3
 bits_per_month = 23
 tree_info = 0
+server_frames_ahead = 10
+server_save_game_on_quit = 1
 
 # The following are our personal preferences
-starting_money = 1000000
+ai_construction_speed = 2000
+starting_money = 10000000
+starting_year = 1915
 toll_waycost_percentage = 5
 maximum_in_transit_percentage = 10000
 crossconnect_factories_percentage = 10
