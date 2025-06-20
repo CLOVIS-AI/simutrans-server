@@ -6,7 +6,7 @@ RUN pacman -Syuu --noconfirm svn cmake gcc-libs zlib sdl2 libpng bzip2 freetype2
 WORKDIR /opt/simutrans
 RUN svn checkout svn://servers.simutrans.org/simutrans/trunk
 WORKDIR /opt/simutrans/trunk
-RUN svn update -r r11590 # TODO: Parameterize somehow?
+RUN svn update -r r11671 # TODO: Parameterize somehow?
 RUN cmake -DCMAKE_BUILD_TYPE=Release -DSIMUTRANS_BACKEND=posix -B build
 RUN cmake --build build --target install
 
